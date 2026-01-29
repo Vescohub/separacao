@@ -1,0 +1,36 @@
+[24-Apr-2025 17:43:39 America/Fortaleza] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php:34
+Stack trace:
+#0 /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/controller/salvaSeparacao.php(15): SeparacaoModel->salvarSeparacoes(Array)
+#1 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php on line 34
+[28-Apr-2025 20:15:19 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`figlim89_banco_fgp`.`separacao`, CONSTRAINT `fk_idApi_separacao` FOREIGN KEY (`id_api`) REFERENCES `tokens_tiny` (`id`)) in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php:37
+Stack trace:
+#0 /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php(37): PDOStatement->execute(Array)
+#1 /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/controller/salvaSeparacao.php(15): SeparacaoModel->salvarSeparacoes(Array)
+#2 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php on line 37
+[28-Apr-2025 20:20:49 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`figlim89_banco_fgp`.`separacao`, CONSTRAINT `fk_idApi_separacao` FOREIGN KEY (`id_api`) REFERENCES `tokens_tiny` (`id`)) in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php:37
+Stack trace:
+#0 /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php(37): PDOStatement->execute(Array)
+#1 /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/controller/salvaSeparacao.php(15): SeparacaoModel->salvarSeparacoes(Array)
+#2 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php on line 37
+[06-May-2025 16:49:17 America/Fortaleza] PHP Warning:  Undefined array key "id" in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php on line 38
+[06-May-2025 16:49:17 America/Fortaleza] PHP Warning:  Undefined array key "loja" in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php on line 39
+[06-May-2025 16:49:17 America/Fortaleza] PHP Warning:  Undefined array key "api" in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php on line 40
+[06-May-2025 16:49:17 America/Fortaleza] PHP Warning:  Undefined array key "situacao" in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php on line 41
+[06-May-2025 16:49:17 America/Fortaleza] PHP Warning:  Undefined array key "formaEnvio" in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php on line 42
+[06-May-2025 16:49:17 America/Fortaleza] PHP Warning:  Undefined array key "idOrigem" in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php on line 43
+[06-May-2025 16:49:17 America/Fortaleza] PHP Warning:  Undefined array key "objOrigem" in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php on line 44
+[06-May-2025 16:49:17 America/Fortaleza] PHP Warning:  Undefined array key "dataCriacao" in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php on line 45
+[06-May-2025 16:49:17 America/Fortaleza] PHP Warning:  Undefined array key "dataSeparacao" in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php on line 46
+[06-May-2025 16:49:17 America/Fortaleza] PHP Warning:  Undefined array key "dataCheckout" in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php on line 47
+[06-May-2025 16:49:17 America/Fortaleza] PHP Warning:  Undefined array key "destinatario" in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php on line 48
+[06-May-2025 16:49:17 America/Fortaleza] PHP Warning:  Undefined array key "idContato" in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php on line 49
+[06-May-2025 16:49:17 America/Fortaleza] PHP Warning:  Undefined array key "numero" in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php on line 50
+[06-May-2025 16:49:17 America/Fortaleza] PHP Warning:  Undefined array key "dataEmissao" in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php on line 51
+[06-May-2025 16:49:17 America/Fortaleza] PHP Warning:  Undefined array key "idFormaEnvio" in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php on line 52
+[06-May-2025 16:49:17 America/Fortaleza] PHP Warning:  Undefined array key "numeroPedidoEcommerce" in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php on line 53
+[06-May-2025 16:49:17 America/Fortaleza] PHP Warning:  Undefined array key "idOrigemVinc" in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php on line 54
+[06-May-2025 16:49:17 America/Fortaleza] PHP Warning:  Undefined array key "objOrigemVinc" in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php on line 55
+[06-May-2025 16:49:17 America/Fortaleza] PHP Warning:  Undefined array key "situacaoVenda" in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php on line 56

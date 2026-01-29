@@ -1,0 +1,94 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: white;
+    margin: 0;
+    padding: 20px;
+}
+.dashboard {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    gap: 20px;
+    align-items: start;
+}
+.sidebar {
+    background: #1e1e1e;
+    padding: 20px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+    border-radius: 10px;
+}
+.content {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+.box {
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0px 0px 10px rgba(255, 255, 255, 0.2);
+}
+.aguardando {
+    background: #f76430;
+    color: white;
+    box-shadow: 0px 0px 10px rgba(247, 100, 48, 0.5);
+}
+.em-separacao {
+    background: #e7be00;
+    color: black;
+    box-shadow: 0px 0px 10px rgba(231, 190, 0, 0.5);
+}
+.separado {
+    background: #4de889;
+    color: black;
+    box-shadow: 0px 0px 10px rgba(77, 232, 137, 0.5);
+}
+.embalado {
+    background: #00bfff;
+    color: white;
+    box-shadow: 0px 0px 10px rgba(0, 191, 255, 0.5);
+}
+.table-container {
+    grid-column: span 3;
+    background: #1e1e1e;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px rgba(255, 255, 255, 0.2);
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    background: #2a2a2a;
+    border-radius: 5px;
+    overflow: hidden;
+}
+th, td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #444;
+}
+th {
+    background-color: #333;
+    color: yellow;
+}
+.loja-container {
+    background: #1e1e1e;
+    padding: 15px;
+    margin-top: 10px;
+    border-radius: 8px;
+}
+.check-button {
+    width: 30px;
+    height: 30px;
+    background-color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.checked {
+    background-color: #4de889;
+}

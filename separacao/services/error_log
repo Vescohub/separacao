@@ -1,0 +1,418 @@
+[31-Jul-2025 17:01:26 America/Fortaleza] PHP Warning:  require_once(/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/model/userModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/login.php on line 4
+[31-Jul-2025 17:01:26 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/model/userModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/login.php:4
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/login.php on line 4
+[31-Jul-2025 17:02:00 America/Fortaleza] PHP Warning:  require_once(/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/model/userModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/login.php on line 4
+[31-Jul-2025 17:02:00 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/model/userModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/login.php:4
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/login.php on line 4
+[31-Jul-2025 17:03:15 America/Fortaleza] PHP Warning:  require_once(/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/model/userModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/login.php on line 4
+[31-Jul-2025 17:03:15 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/model/userModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/login.php:4
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/login.php on line 4
+[31-Jul-2025 17:04:21 America/Fortaleza] PHP Warning:  require_once(/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/model/userModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/login.php on line 4
+[31-Jul-2025 17:04:21 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/model/userModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/login.php:4
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/login.php on line 4
+[31-Jul-2025 18:16:04 America/Fortaleza] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 4
+[31-Jul-2025 18:16:04 America/Fortaleza] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:3) in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 5
+[31-Jul-2025 18:16:04 America/Fortaleza] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:3) in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 6
+[31-Jul-2025 18:16:04 America/Fortaleza] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:3) in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 7
+[31-Jul-2025 18:16:04 America/Fortaleza] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:3) in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 8
+[31-Jul-2025 18:16:04 America/Fortaleza] PHP Warning:  require_once(/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services../model/conexao.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 11
+[31-Jul-2025 18:16:04 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services../model/conexao.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:11
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 11
+[31-Jul-2025 18:16:20 America/Fortaleza] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 4
+[31-Jul-2025 18:16:20 America/Fortaleza] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:3) in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 5
+[31-Jul-2025 18:16:20 America/Fortaleza] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:3) in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 6
+[31-Jul-2025 18:16:20 America/Fortaleza] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:3) in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 7
+[31-Jul-2025 18:16:20 America/Fortaleza] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:3) in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 8
+[31-Jul-2025 18:16:20 America/Fortaleza] PHP Warning:  require_once(/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services../model/conexao.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 11
+[31-Jul-2025 18:16:20 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services../model/conexao.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:11
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 11
+[31-Jul-2025 18:16:41 America/Fortaleza] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 4
+[31-Jul-2025 18:16:41 America/Fortaleza] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:3) in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 5
+[31-Jul-2025 18:16:41 America/Fortaleza] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:3) in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 6
+[31-Jul-2025 18:16:41 America/Fortaleza] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:3) in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 7
+[31-Jul-2025 18:16:41 America/Fortaleza] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:3) in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 8
+[31-Jul-2025 18:16:41 America/Fortaleza] PHP Warning:  require_once(/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services../model/conexao.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 12
+[31-Jul-2025 18:16:41 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services../model/conexao.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:12
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 12
+[31-Jul-2025 18:16:56 America/Fortaleza] PHP Warning:  require_once(/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services../model/conexao.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 10
+[31-Jul-2025 18:16:56 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services../model/conexao.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:10
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 10
+[01-Aug-2025 12:54:40 America/Fortaleza] PHP Warning:  require_once(/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/model/conexao.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/test_horarios_corte_v2.php on line 9
+[01-Aug-2025 12:54:40 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/model/conexao.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/test_horarios_corte_v2.php:9
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/test_horarios_corte_v2.php on line 9
+[01-Aug-2025 12:55:25 America/Fortaleza] PHP Warning:  require_once(/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/model/conexao.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/test_horarios_corte_v2.php on line 9
+[01-Aug-2025 12:55:25 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/model/conexao.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/test_horarios_corte_v2.php:9
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/test_horarios_corte_v2.php on line 9
+[01-Aug-2025 13:02:03 America/Fortaleza] PHP Warning:  require_once(/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/model/conexao.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/install_horarios_corte.php on line 7
+[01-Aug-2025 13:02:03 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/model/conexao.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/install_horarios_corte.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/install_horarios_corte.php on line 7
+[01-Aug-2025 13:02:21 America/Fortaleza] PHP Warning:  require_once(/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services../model/conexao.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/install_horarios_corte.php on line 7
+[01-Aug-2025 13:02:21 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services../model/conexao.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/install_horarios_corte.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/install_horarios_corte.php on line 7
+[01-Aug-2025 13:04:04 America/Fortaleza] PHP Warning:  require_once(/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services../model/conexao.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/install_horarios_corte.php on line 7
+[01-Aug-2025 13:04:04 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services../model/conexao.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/install_horarios_corte.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/install_horarios_corte.php on line 7
+[01-Aug-2025 13:05:21 America/Fortaleza] PHP Warning:  Undefined variable $sqlFile in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/install_horarios_corte.php on line 13
+[01-Aug-2025 13:05:51 America/Fortaleza] PHP Warning:  Undefined variable $sqlFile in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/install_horarios_corte.php on line 13
+[01-Aug-2025 13:06:10 America/Fortaleza] PHP Warning:  Undefined variable $sqlFile in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/install_horarios_corte.php on line 13
+[01-Aug-2025 13:06:41 America/Fortaleza] PHP Warning:  Undefined variable $sqlFile in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/install_horarios_corte.php on line 13
+[01-Aug-2025 13:06:49 America/Fortaleza] PHP Warning:  Undefined variable $sqlFile in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/install_horarios_corte.php on line 13
+[01-Aug-2025 13:06:51 America/Fortaleza] PHP Warning:  Undefined variable $sqlFile in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/install_horarios_corte.php on line 13
+[01-Aug-2025 13:09:54 America/Fortaleza] PHP Warning:  require_once(/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/model/conexao.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/test_horarios_corte_v2.php on line 9
+[01-Aug-2025 13:09:54 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/model/conexao.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/test_horarios_corte_v2.php:9
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/test_horarios_corte_v2.php on line 9
+[01-Aug-2025 13:10:10 America/Fortaleza] PHP Warning:  require_once(/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services../model/conexao.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/test_horarios_corte_v2.php on line 9
+[01-Aug-2025 13:10:10 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services../model/conexao.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/test_horarios_corte_v2.php:9
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/test_horarios_corte_v2.php on line 9
+[01-Aug-2025 13:10:24 America/Fortaleza] PHP Warning:  require_once(/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/test_horarios_corte_v2.php on line 48
+[01-Aug-2025 13:10:24 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/test_horarios_corte_v2.php:48
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/test_horarios_corte_v2.php on line 48
+[01-Aug-2025 13:11:09 America/Fortaleza] PHP Warning:  require_once(/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/model/userModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/test_horarios_corte_v2.php on line 74
+[01-Aug-2025 13:11:09 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/model/userModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/test_horarios_corte_v2.php:74
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/test_horarios_corte_v2.php on line 74
+[01-Aug-2025 13:21:58 America/Fortaleza] PHP Warning:  require_once(/conexao.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/HorarioCorteModel.php on line 4
+[01-Aug-2025 13:21:58 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/conexao.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/HorarioCorteModel.php:4
+Stack trace:
+#0 /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/test_horarios_corte_v2.php(48): require_once()
+#1 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/HorarioCorteModel.php on line 4
+[01-Aug-2025 13:30:31 America/Fortaleza] PHP Warning:  require_once(/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/model/conexao.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 10
+[01-Aug-2025 13:30:31 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/model/conexao.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:10
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 10
+[01-Aug-2025 13:30:34 America/Fortaleza] PHP Warning:  require_once(/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/model/conexao.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 10
+[01-Aug-2025 13:30:34 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/model/conexao.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:10
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 10
+[01-Aug-2025 13:30:35 America/Fortaleza] PHP Warning:  require_once(/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/model/conexao.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 10
+[01-Aug-2025 13:30:35 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/model/conexao.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:10
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 10
+[01-Aug-2025 13:30:54 America/Fortaleza] PHP Warning:  require_once(/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services../model/conexao.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 10
+[01-Aug-2025 13:30:54 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services../model/conexao.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:10
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 10
+[01-Aug-2025 13:31:56 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 14
+[01-Aug-2025 13:31:56 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:14
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 14
+[01-Aug-2025 13:32:25 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 13:32:25 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 13:39:12 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 13:39:12 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 13:39:42 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 13:39:42 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 13:39:48 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 13:39:48 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 13:40:44 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 13:40:44 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 13:41:05 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 13:41:05 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 13:42:19 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 13:42:19 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 13:42:34 America/Fortaleza] PHP Warning:  require_once(/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/model/conexao.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/test_dashboard.php on line 9
+[01-Aug-2025 13:42:34 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/model/conexao.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/test_dashboard.php:9
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/test_dashboard.php on line 9
+[01-Aug-2025 13:45:04 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 13:45:04 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 13:47:02 America/Fortaleza] PHP Warning:  require_once(/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/model/userModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 10
+[01-Aug-2025 13:47:02 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/model/userModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:10
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 10
+[01-Aug-2025 13:47:39 America/Fortaleza] PHP Fatal error:  Uncaught Error: Class "HorarioCorteModel" not found in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:24
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 24
+[01-Aug-2025 13:47:46 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 13:47:46 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 13:49:10 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 13:49:10 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 13:49:22 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 13:49:22 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 13:52:50 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 13:52:50 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 13:52:53 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 13:52:53 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 13:53:29 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 14
+[01-Aug-2025 13:53:29 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:14
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 14
+[01-Aug-2025 13:54:47 America/Fortaleza] PHP Warning:  require_once(/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/model/conexao.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 10
+[01-Aug-2025 13:54:47 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/model/conexao.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:10
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 10
+[01-Aug-2025 13:55:11 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 13:55:11 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 14:00:11 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 14:00:12 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 14:05:12 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 14:05:12 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 14:10:12 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 14:10:12 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 14:15:11 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 14:15:11 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 14:20:12 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 14:20:12 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 14:25:11 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 14:25:11 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 14:30:12 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 14:30:12 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 14:35:11 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 14:35:11 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 14:40:11 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 14:40:11 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 14:45:12 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 14:45:12 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 14:46:13 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 14:46:13 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 14:49:30 America/Fortaleza] PHP Warning:  require_once(/conexao.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/HorarioCorteModel.php on line 4
+[01-Aug-2025 14:49:30 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/conexao.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/HorarioCorteModel.php:4
+Stack trace:
+#0 /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/horarios_corte_api.php(17): require_once()
+#1 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/HorarioCorteModel.php on line 4
+[01-Aug-2025 14:49:30 America/Fortaleza] PHP Warning:  require_once(/conexao.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/HorarioCorteModel.php on line 4
+[01-Aug-2025 14:49:30 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/conexao.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/HorarioCorteModel.php:4
+Stack trace:
+#0 /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/horarios_corte_api.php(17): require_once()
+#1 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/HorarioCorteModel.php on line 4
+[01-Aug-2025 14:49:30 America/Fortaleza] PHP Warning:  require_once(/conexao.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/HorarioCorteModel.php on line 4
+[01-Aug-2025 14:49:30 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/conexao.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/HorarioCorteModel.php:4
+Stack trace:
+#0 /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/horarios_corte_api.php(17): require_once()
+#1 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/HorarioCorteModel.php on line 4
+[01-Aug-2025 14:50:47 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 14:50:47 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 14:55:12 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 14:55:12 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 14:56:21 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 14:56:21 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 14:56:26 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 14:56:26 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 14:56:42 America/Fortaleza] PHP Warning:  require_once(/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model../model/conexao.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php on line 4
+[01-Aug-2025 14:56:42 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model../model/conexao.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php:4
+Stack trace:
+#0 /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php(11): require_once()
+#1 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php on line 4
+[01-Aug-2025 14:58:03 America/Fortaleza] PHP Warning:  require_once(/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model../model/conexao.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php on line 4
+[01-Aug-2025 14:58:03 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model../model/conexao.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php:4
+Stack trace:
+#0 /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/test_dashboard.php(34): require_once()
+#1 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php on line 4
+[01-Aug-2025 14:58:41 America/Fortaleza] PHP Warning:  require_once(/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model../model/conexao.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php on line 4
+[01-Aug-2025 14:58:41 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model../model/conexao.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php:4
+Stack trace:
+#0 /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/test_dashboard.php(34): require_once()
+#1 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php on line 4
+[01-Aug-2025 14:59:23 America/Fortaleza] PHP Warning:  require_once(/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model../model/conexao.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php on line 4
+[01-Aug-2025 14:59:23 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model../model/conexao.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php:4
+Stack trace:
+#0 /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/test_dashboard.php(35): require_once()
+#1 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php on line 4
+[01-Aug-2025 14:59:32 America/Fortaleza] PHP Warning:  require_once(/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model../model/conexao.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php on line 4
+[01-Aug-2025 14:59:32 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model../model/conexao.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php:4
+Stack trace:
+#0 /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/test_dashboard.php(34): require_once()
+#1 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/model/separacaoModel.php on line 4
+[01-Aug-2025 14:59:55 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 14:59:55 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 15:00:46 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 15:00:46 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 15:05:47 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 15:05:47 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 15:05:48 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 15:05:48 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 15:06:56 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 14
+[01-Aug-2025 15:06:56 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:14
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 14
+[01-Aug-2025 15:07:21 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 14
+[01-Aug-2025 15:07:21 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:14
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 14
+[01-Aug-2025 15:07:39 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 14
+[01-Aug-2025 15:07:39 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:14
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 14
+[01-Aug-2025 15:07:46 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 14
+[01-Aug-2025 15:07:46 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:14
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 14
+[01-Aug-2025 15:08:02 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 15:08:02 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 15:09:00 America/Fortaleza] PHP Fatal error:  Uncaught Error: Class "HorarioCorteModel" not found in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:25
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 25
+[01-Aug-2025 15:09:27 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 15:09:27 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 15:09:37 America/Fortaleza] PHP Warning:  require_once(/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/model/userModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 10
+[01-Aug-2025 15:09:37 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '/home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/model/userModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:10
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 10
+[01-Aug-2025 15:10:47 America/Fortaleza] PHP Warning:  require_once(../HorarioCorteModel.php): Failed to open stream: No such file or directory in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
+[01-Aug-2025 15:10:47 America/Fortaleza] PHP Fatal error:  Uncaught Error: Failed opening required '../HorarioCorteModel.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php:13
+Stack trace:
+#0 {main}
+  thrown in /home1/figlim89/joao.figlimp.com.br/joao/separacao/separacao/services/dashboard_api.php on line 13
